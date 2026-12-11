@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The app · Delta Brief</title>
+<meta name="description" content="How the Delta Brief desktop app signs in with TikTok and uploads finished videos as drafts.">
+<link rel="canonical" href="https://hannan112.github.io/deltabrief-legal/app.html">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="512x512" href="img/icon-512.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="The app · Delta Brief"><meta property="og:description" content="How the Delta Brief desktop app signs in with TikTok and uploads finished videos as drafts.">
+<meta property="og:image" content="https://hannan112.github.io/deltabrief-legal/img/icon-512.png"><meta property="og:url" content="https://hannan112.github.io/deltabrief-legal/app.html">
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="img/icon-512.png" alt="" width="48" height="48">Delta Brief</a><nav aria-label="Main"><a href="./">Home</a><a href="videos.html">Videos</a><a href="app.html" aria-current=page>The app</a><a href="about.html">About</a></nav></div></header>
+<main>
+
+<section><div class="wrap"><h1>The Delta Brief app</h1><p>The Delta Brief app (Delta Brief Uploader) is a desktop tool that sends our finished videos to our own accounts. It is used by the Delta Brief team and is not offered for download.</p>
+<p>With TikTok, it does one job: it places a finished video in our TikTok inbox as a draft. It never posts by itself.</p></div></section>
+<section><div class="wrap">
+<div class="row"><div><h2>1. Sign in with TikTok</h2><p>The account owner signs in through TikTok’s own login page (Login Kit) and sees exactly what the app asks for:</p><ul><li><strong>Profile info</strong> (user.info.basic), which shows the account being connected</li><li><strong>Upload draft content</strong> (video.upload)</li></ul><p>The app never sees the TikTok password.</p></div><img src="img/step-signin.jpg" width="600" height="716" alt="TikTok consent screen asking to allow Delta Brief to access profile info and upload draft content"></div>
+<div class="row"><div><h2>2. Upload the video as a draft</h2><p>Once a video is approved in the app, it is uploaded through TikTok’s Content Posting API. The app then checks that TikTok has received it.</p></div><img src="img/step-upload.jpg" width="1230" height="345" alt="The desktop app uploading an approved video to the TikTok inbox as a draft"></div>
+<div class="row"><div><h2>3. Review and post in TikTok</h2><p>The owner opens the draft from the TikTok inbox, checks the video, writes the caption, chooses who can see it and taps Post.</p></div><img src="img/step-draft.jpg" loading="lazy" width="462" height="1000" alt="The uploaded draft open in the TikTok app, ready for review"></div>
+</div></section>
+<section><div class="wrap"><h2>Your data</h2><p>Sign-in tokens stay on our own computer. The app has no ads and no analytics, and no data is sold. Access can be removed at any time in TikTok’s settings.</p><div class="btns"><a class="btn" href="privacy.html">Privacy Policy</a><a class="btn" href="terms.html">Terms of Service</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>&copy; 2026 Delta Brief</span><a href="https://www.youtube.com/@delta_brief">YouTube</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></footer>
+</body>
+</html>

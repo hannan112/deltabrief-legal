@@ -1,3 +1,3 @@
-# deltabrief-legal
+# Delta Brief website
 
-Privacy Policy and Terms of Service for Delta Brief Uploader, served with GitHub Pages.
+Website of the Delta Brief video channel and its upload app, served with GitHub Pages. Keep the two tiktok*.txt files: they verify the site with TikTok.
